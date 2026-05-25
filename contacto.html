@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto — RMCJYA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="ICONO-RMCJYA.png" type="image/x-icon">
+</head>
+<body class="dark">
+
+    <!-- Barra de navegación -->
+    <nav class="menu">
+        <div class="logo">
+            <img src="ICONO-RMCJYA.png" alt="RMCJYA Logo" class="logo-img">
+            RMCJYA
+        </div>
+        <ul class="menu-links">
+            <li><a href="Index.html">Inicio</a></li>
+            <li><a href="Nosotros.html">Nosotros</a></li>
+            <li><a href="Mantenimiento.html">Mantenimiento</a></li>
+            <li><a href="contacto.html" class="active">Contacto</a></li>
+        </ul>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+    </nav>
+
+    <!-- Menú desplegable (móvil) -->
+    <div class="menu-dropdown" id="menuDropdown">
+        <a href="Index.html" class="menu-dropdown-item">► Inicio</a>
+        <a href="Nosotros.html" class="menu-dropdown-item">► Nosotros</a>
+        <a href="Mantenimiento.html" class="menu-dropdown-item">► Mantenimiento</a>
+        <a href="contacto.html" class="menu-dropdown-item active">✓ Contacto</a>
+    </div>
+
+    <!-- Encabezado de página -->
+    <div class="page-header">
+        <span class="hero-tag">Estamos para ayudarte</span>
+        <h1>Ponte en <span style="color: var(--accent)">Contacto</span></h1>
+        <p>Solicita un diagnóstico gratuito o resuelve tus dudas</p>
+    </div>
+
+    <!-- Banner de bienvenida -->
+    <div class="contact-banner">
+        <img src="imagenes/Imagencontacto.webp" alt="Técnico atendiendo cliente" class="contact-banner-img">
+        <div class="contact-banner-overlay">
+            <p>📞 Respondemos en <strong>menos de 24 horas</strong> hábiles</p>
+        </div>
+    </div>
+
+    <!-- Imagen adicional -->
+    <div style="text-align: center; padding: 40px 60px;">
+        <img src="imagenes/imagencontacto2.jpg" alt="Contacto RMCJYA" class="contact-img" style="max-width: 600px; width: 100%; height: auto;">
+    </div>
+
+    <!-- Información y formulario -->
+    <div class="contact-layout">
+
+        <!-- Información de contacto -->
+        <div class="contact-info">
+            <h2>¿Cómo podemos ayudarte?</h2>
+            <p>Atendemos todo tipo de fallas y mantenimientos en equipos tecnológicos. Contáctanos
+            por cualquiera de los siguientes medios o completa el formulario y te responderemos
+            a la brevedad posible.</p>
+
+            <div class="info-item">
+                <div class="info-icon">📍</div>
+                <div>
+                    <h4>Ubicación</h4>
+                    <p>Disponible en tu Cutupu, La vega — atención a domicilio y en taller</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">📞</div>
+                <div>
+                    <h4>Teléfono / WhatsApp</h4>
+                    <p>+1 829 440 4230<br>Lunes a Sábado · 8am – 6pm</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">📧</div>
+                <div>
+                    <h4>Correo Electrónico</h4>
+                    <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="41222e2f352022352e01332c222b38206f222e2c">[jonarufino3@gmail.com&#160;protected]</a></p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">⏱️</div>
+                <div>
+                    <h4>Tiempo de respuesta</h4>
+                    <p>Respondemos en menos de 24 horas</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Formulario de contacto -->
+        <div class="contact-form">
+            <h2>Envíanos un mensaje</h2>
+
+            <div class="form-group">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" placeholder="Ej: Juan García">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" placeholder="tu@correo.com">
+            </div>
+
+            <div class="form-group">
+                <label for="telefono">Teléfono (opcional)</label>
+                <input type="tel" id="telefono" placeholder="+1 000-000-0000">
+            </div>
+
+            <div class="form-group">
+                <label for="servicio">Servicio requerido</label>
+                <select id="servicio">
+                    <option value="" disabled selected>Selecciona un servicio...</option>
+                    <option>Mantenimiento preventivo</option>
+                    <option>Eliminación de virus</option>
+                    <option>Reinstalación de sistema operativo</option>
+                    <option>Reparación de laptop</option>
+                    <option>Recuperación de datos</option>
+                    <option>Configuración de red</option>
+                    <option>Cambio de disco / RAM</option>
+                    <option>Otro</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="mensaje">Descripción del problema</label>
+                <textarea id="mensaje" placeholder="Describe brevemente el problema o lo que necesitas..."></textarea>
+            </div>
+
+            <button type="button" class="btn-submit" id="submitBtn" onclick="enviarFormulario()">Enviar Mensaje</button>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-section">
+            <h4>Páginas</h4>
+            <ul>
+                <li><a href="Index.html">Inicio</a></li>
+                <li><a href="Nosoteros.html">Nosotros</a></li>
+                <li><a href="Mantenimiento.html">Servicios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h4>Contacto</h4>
+            <ul>
+                <li>📞 829 440 4230</li>
+                <li>📧 info@rmcjya.com</li>
+                <li>⏰ Lunes - Viernes</li>
+                <li>8:00 AM - 4:00 PM</li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h4>Ubicación</h4>
+            <ul>
+                <li>📍 Cutupu</li>
+                <li>La Vega</li>
+                <li>República Dominicana</li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h4>Autores</h4>
+            <ul>
+                <li>Adin Mendoza</li>
+                <li>Luis yammal Reynoso</li>
+                <li>Jonas Rufino</li>
+            </ul>
+        </div>
+        
+        <div class="footer-bottom">
+            <span>© 2025 RMCJYA Technology Maintenance</span>
+            <span>Todos los derechos reservados</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
